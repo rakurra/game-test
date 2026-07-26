@@ -300,8 +300,7 @@ gravity()
 lava()
 enemy()
 new_screen()
-# character.scale("all", 0, 0, 0.25, 0.25)
-# ground.scale("all", 0, 0, 0.25, 0.25)
+
 
 root.mainloop()
 
